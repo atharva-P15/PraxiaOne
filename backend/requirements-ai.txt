@@ -1,0 +1,4 @@
+# MED-BERT / PubMed-BERT (optional — enables biomedical transformer embeddings)
+-r requirements.txt
+torch>=2.0.0
+transformers>=4.36.0
